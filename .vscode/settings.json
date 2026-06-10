@@ -1,3 +1,4 @@
 {
-    "dotnet.defaultSolution": "SampleApp/SampleApp.sln"
+    "dotnet.defaultSolution": "SampleApp/SampleApp.sln",
+    "github.copilot.chat.agentDebugLog.fileLogging.enabled": true
 }
